@@ -1,11 +1,11 @@
 # 🚀 PrepEngine AI - Enterprise-Level Placement & Adaptive Testing SaaS
 
-**PrepEngine AI** is a production-ready, interactive AI placement and adaptive testing SaaS platform. Powered by Google's Gemini 2.5 Flash and Google Search Grounding, it synthesizes unique, highly-challenging, real-time interview questions precisely benchmarked for specific target companies (FAANG, Indian MNCs, Startups, GATE). 
+**PrepEngine AI** is a production-ready, interactive AI placement and adaptive testing SaaS platform. it synthesizes unique, highly-challenging, real-time interview questions precisely benchmarked for specific target companies (FAANG, Indian MNCs, Startups, GATE). 
 
 The platform features an ultra-slick, modern glassmorphism UI, granular subject-topic filtering, deep performance analytics, and automated PDF report generation.
 
 ## ✨ Features
-- **🧠 Dynamic AI Question Synthesis:** Generates completely unseen theoretical, scenario-based, and coding logic questions via Gemini API.
+- **🧠 Dynamic AI Question Synthesis:** Generates completely unseen theoretical, scenario-based, and coding logic questions.
 - **🌐 Real-Time Google Search Grounding:** Leverages Google Search directly inside the LLM prompt to pull real-world constraints, exact patterns asked by companies, and recent tech interview trends.
 - **📚 Exhaustive Topic Matrix:** Deep hierarchical filter system covering:
   - Core CS (OS, Networking, DBMS)
@@ -21,7 +21,6 @@ The platform features an ultra-slick, modern glassmorphism UI, granular subject-
 
 ## 🛠️ Tech Stack
 - **Frontend / Framework:** [Streamlit](https://streamlit.io/)
-- **AI Engine:** Google Gemini API (`gemini-2.5-flash`) via `google-genai` SDK
 - **Database:** SQLite3
 - **Data Viz:** Pandas & Plotly Express
 - **PDF Export:** fpdf2
@@ -49,13 +48,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 4. Configure Environment Variables
-Rename the `.env.example` file to `.env` and add your Gemini API Key:
-```env
-GEMINI_API_KEY=your_actual_gemini_api_key_here
-```
-
-### 5. Run the Application
+### 4. Run the Application
 ```bash
 streamlit run app.py
 ```
@@ -65,8 +58,7 @@ The app will automatically initialize the `prepengine.db` SQLite database and op
 1. Push this repository to your GitHub account.
 2. Go to [Streamlit Community Cloud](https://share.streamlit.io/).
 3. Click **Deploy an App** and select your repository and `app.py` as the main file path.
-4. Under **Advanced Settings**, paste your `GEMINI_API_KEY` into the Secrets section.
-5. Click **Deploy!**
+4. Click **Deploy!**
 
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
