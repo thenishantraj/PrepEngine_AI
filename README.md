@@ -1,13 +1,13 @@
-# 🚀 PrepEngine AI - Enterprise-Level Placement & Adaptive Testing SaaS
+# PrepEngine AI - Enterprise-Level Placement & Adaptive Testing SaaS
 
 **PrepEngine AI** is a production-ready, interactive AI placement and adaptive testing SaaS platform. it synthesizes unique, highly-challenging, real-time interview questions precisely benchmarked for specific target companies (FAANG, Indian MNCs, Startups, GATE). 
 
 The platform features an ultra-slick, modern glassmorphism UI, granular subject-topic filtering, deep performance analytics, and automated PDF report generation.
 
 ## ✨ Features
-- **🧠 Dynamic AI Question Synthesis:** Generates completely unseen theoretical, scenario-based, and coding logic questions.
-- **🌐 Real-Time Google Search Grounding:** Leverages Google Search directly inside the LLM prompt to pull real-world constraints, exact patterns asked by companies, and recent tech interview trends.
-- **📚 Exhaustive Topic Matrix:** Deep hierarchical filter system covering:
+- ** Dynamic AI Question Synthesis:** Generates completely unseen theoretical, scenario-based, and coding logic questions.
+- ** Real-Time Google Search Grounding:** Leverages Google Search directly inside the LLM prompt to pull real-world constraints, exact patterns asked by companies, and recent tech interview trends.
+- ** Exhaustive Topic Matrix:** Deep hierarchical filter system covering:
   - Core CS (OS, Networking, DBMS)
   - Languages & Frameworks (Python, C++, Java, Django, FastAPI)
   - System Design (LLD, HLD, Distributed Systems)
