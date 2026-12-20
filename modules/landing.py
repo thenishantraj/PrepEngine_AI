@@ -1,6 +1,6 @@
 import streamlit as st
 
-def show_landing():
+def show_landing(is_authenticated=True):
     st.markdown("""
         <div style='text-align: center; padding: 2rem;'>
             <h1 style='font-size: 3rem; background: -webkit-linear-gradient(#4F46E5, #10B981); -webkit-background-clip: text; -webkit-text-fill-color: transparent;'>
@@ -25,6 +25,11 @@ def show_landing():
         
     st.divider()
     
-    if st.button("🚀 Start New Test", type="primary", use_container_width=True):
-        st.session_state['current_page'] = 'test_setup'
-        st.rerun()
+    if is_authenticated:
+        if st.button("🚀 Start New Test", type="primary", use_container_width=True):
+            st.session_state['current_page'] = 'test_setup'
+            st.rerun()
+    else:
+        if st.button("Login / Register to Get Started 🚀", type="primary", use_container_width=True):
+            st.session_state['show_auth'] = True
+            st.rerun()

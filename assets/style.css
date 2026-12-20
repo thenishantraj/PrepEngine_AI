@@ -2,23 +2,28 @@
 :root {
     --primary-color: #4F46E5;
     --secondary-color: #10B981;
-    --background-dark: #0f172a;
-    --text-dark: #f8fafc;
-    --card-dark: #1e293b;
 }
 
 body {
     font-family: 'Inter', sans-serif;
 }
 
-/* Glassmorphism for cards */
-.stCard, .stForm, div[data-testid="stExpander"] {
-    background: rgba(30, 41, 59, 0.7) !important;
+/* Glassmorphism for cards - using adaptive transparency to support both light and dark modes */
+.stCard, div[data-testid="stExpander"] {
+    background-color: transparent !important;
     backdrop-filter: blur(10px) !important;
     border-radius: 12px !important;
-    border: 1px solid rgba(255,255,255,0.1) !important;
+    border: 1px solid rgba(128, 128, 128, 0.2) !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05) !important;
+}
+
+/* Make forms pop without forcing dark gray in light mode */
+.stForm {
+    border-radius: 12px !important;
+    border: 1px solid rgba(128, 128, 128, 0.2) !important;
     padding: 1.5rem !important;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05) !important;
+    background-color: transparent !important;
 }
 
 /* Primary Button Styling */
@@ -36,7 +41,12 @@ button[kind="primary"]:hover {
     box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4) !important;
 }
 
-/* Ensure text readability */
-h1, h2, h3, h4, h5, h6, p, span, div {
-    color: inherit;
+/* Ensure inputs are high contrast */
+div[data-baseweb="input"], div[data-baseweb="select"] {
+    border-radius: 6px !important;
+}
+
+/* Ensure labels are highly visible */
+label[data-testid="stWidgetLabel"] p {
+    font-weight: 600 !important;
 }

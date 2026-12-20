@@ -17,7 +17,13 @@ except Exception:
 
 def main():
     if 'user_id' not in st.session_state:
-        auth_ui()
+        if not st.session_state.get('show_auth', False):
+            show_landing(is_authenticated=False)
+        else:
+            auth_ui()
+            if st.button("← Back to Home"):
+                st.session_state['show_auth'] = False
+                st.rerun()
     else:
         # Sidebar navigation
         with st.sidebar:
