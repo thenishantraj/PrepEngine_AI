@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=780&lines=PrepEngine+AI+%E2%80%94+Technical+Interview+Prep+OS;Company-Benchmarked+Mock+Questions+%26+AI+Grading;Topic+Analytics+%E2%80%A2+SQLite+History+%E2%80%A2+PDF+Reports" alt="PrepEngine AI Typing Banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=780&lines=PrepEngine+AI+%E2%80%94+Technical+Interview+Prep+OS;Company-Benchmarked+Mock+Questions+%26+AI+Grading;Topic+Analytics+%E2%80%A2+SQLite+History+%E2%80%A2+PDF+Reports" alt="PrepEngine AI Typing Banner" />
 
 # 🚀 PrepEngine AI
 
